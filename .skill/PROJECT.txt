@@ -1,0 +1,5 @@
+Scope	Path	Purpose
+Project	<project>/.<your-client>/skills/	Your client’s native location
+Project	<project>/.agents/skills/	Cross-client interoperability
+User	~/.<your-client>/skills/	Your client’s native location
+User	~/.agents/skills/	Cross-client interoperability
