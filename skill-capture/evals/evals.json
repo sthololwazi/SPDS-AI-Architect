@@ -1,24 +1,22 @@
-
-{
-  "skill_name": "skill-capture",
-  "evals": [
+{  "evals": [
     {
-      "id": 1,
-      "prompt": "List all my available skills",
       "expected_output": "A JSON file named available-skills.json containing a list of skills with name, description, and path.",
-      "files": []
+      "files": [],
+      "id": 1,
+      "prompt": "List all my available skills"
     },
     {
-      "id": 2,
-      "prompt": "Scan my project and tell me what skills I have installed",
       "expected_output": "A summary of skills found with their names and descriptions.",
-      "files": []
+      "files": [],
+      "id": 2,
+      "prompt": "Scan my project and tell me what skills I have installed"
     },
     {
-      "id": 3,
-      "prompt": "Export a JSON file of all my skills",
       "expected_output": "A JSON file named available-skills.json with the full skill inventory.",
-      "files": []
+      "files": [],
+      "id": 3,
+      "prompt": "Export a JSON file of all my skills"
     }
-  ]
+  ],
+  "List all my available skills": "skill-capture"
 }
